@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: krishi-mitra
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: MISTRAL_API_KEY
+        sync: false   # you'll be prompted to enter this secret value in the dashboard
+      - key: MISTRAL_CHAT_MODEL
+        value: mistral-large-latest
+      - key: NODE_ENV
+        value: production
+    healthCheckPath: /api/health

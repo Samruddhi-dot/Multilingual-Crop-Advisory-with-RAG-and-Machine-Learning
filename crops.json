@@ -1,0 +1,122 @@
+[
+  {
+    "id": "wheat-sowing",
+    "crop": "Wheat",
+    "topic": "Sowing & Land Preparation",
+    "content": "Wheat (Triticum aestivum) is a rabi (winter) crop in India, sown from late October to mid-November in northern and central plains. Optimal sowing temperature is 18-22°C; sowing later than December reduces yield due to terminal heat stress during grain filling. Land should be ploughed 2-3 times and leveled to ensure uniform irrigation. Seed rate is 100-125 kg/hectare for timely sowing, increased to 125-150 kg/ha for late sowing to compensate for reduced tillering. Row spacing of 20-22.5 cm is standard, with seed depth of 5-6 cm. Popular high-yield varieties include HD-2967, PBW-550, and DBW-187, chosen based on regional climate and irrigation availability."
+  },
+  {
+    "id": "wheat-irrigation",
+    "crop": "Wheat",
+    "topic": "Irrigation Schedule",
+    "content": "Wheat requires 4-6 irrigations depending on soil type and rainfall. The most critical stages are: crown root initiation (CRI) at 20-25 days after sowing — skipping this irrigation can cause 20-30% yield loss; tillering stage at 40-45 days; jointing stage at 60-65 days; flowering/heading at 80-85 days; and grain filling/milk stage at 100-105 days. Light, frequent irrigation is better than heavy flooding, which can cause lodging. In light soils, irrigation interval should be shorter (10-12 days); in heavy clay soils, intervals of 15-20 days suffice. Drip or sprinkler irrigation can save 25-30% water compared to flood irrigation."
+  },
+  {
+    "id": "wheat-pests",
+    "crop": "Wheat",
+    "topic": "Pest & Disease Management",
+    "content": "Major wheat pests include aphids (Macrosiphum miscanthi), termites, and armyworm. Aphids cause yellowing and stunted growth; control with imidacloprid 17.8% SL at 100 ml/ha or neem-based sprays for organic management. Yellow rust (Puccinia striiformis) appears as yellow stripes on leaves during cool, humid weather — spray propiconazole 25% EC at first sign. Loose smut is a seed-borne disease; treat seeds with carboxin or thiram before sowing. Karnal bunt affects grain quality; avoid irrigation during flowering in humid conditions to reduce infection risk. Regular field scouting every 10-15 days during the growing season helps catch infestations early."
+  },
+  {
+    "id": "rice-sowing",
+    "crop": "Rice",
+    "topic": "Sowing & Transplanting",
+    "content": "Rice (Oryza sativa) is grown as a kharif crop, with nursery sowing in May-June and transplanting in June-July after monsoon onset. Seedlings are ready for transplanting at 20-25 days old with 4-5 leaves. Transplant at 2-3 seedlings per hill with spacing of 20x15 cm for high-yield varieties. Direct seeded rice (DSR) is gaining popularity as a water-saving alternative, sown directly in the field at 20-25 kg seed/ha, reducing labor and water use by 15-20% compared to transplanted rice. Puddling (wet tillage) before transplanting helps reduce water percolation and suppress weeds."
+  },
+  {
+    "id": "rice-water",
+    "crop": "Rice",
+    "topic": "Water Management",
+    "content": "Rice is highly water-demanding, traditionally grown under continuous flooding of 5-7 cm water depth. Alternate Wetting and Drying (AWD) is a recommended water-saving technique: allow the field to dry until water level drops 15 cm below the soil surface before re-flooding, which can reduce water use by 30% without yield loss. Critical growth stages requiring assured water are: active tillering, panicle initiation, and flowering — water stress at these stages can cause 20-40% yield reduction. Avoid water stagnation above 10 cm during early seedling stage as it can cause seedling mortality."
+  },
+  {
+    "id": "rice-pests",
+    "crop": "Rice",
+    "topic": "Pest & Disease Management",
+    "content": "Brown planthopper and stem borer are major rice pests. Brown planthopper causes 'hopper burn' (drying of plants in patches); avoid excess nitrogen application which increases susceptibility, and use resistant varieties like Swarna-Sub1. Stem borer larvae bore into stems causing 'deadheart' in vegetative stage and 'whitehead' in reproductive stage; pheromone traps and carbofuran 3G granules at 25 kg/ha are effective. Blast disease (Magnaporthe oryzae) appears as diamond-shaped lesions on leaves; tricyclazole 75% WP spray controls it effectively. Bacterial leaf blight causes water-soaked lesions along leaf margins, worsened by high nitrogen and standing water; use balanced fertilization and resistant varieties to manage."
+  },
+  {
+    "id": "cotton-sowing",
+    "crop": "Cotton",
+    "topic": "Sowing & Varieties",
+    "content": "Cotton (Gossypium spp.) is sown between April and June depending on irrigation availability, with rainfed cotton sown after monsoon onset in June-July. Bt cotton hybrids dominate Indian cultivation, offering resistance to bollworm. Spacing of 90x60 cm to 120x45 cm is recommended depending on hybrid vigor and soil fertility — wider spacing for high-vigor hybrids prevents excessive vegetative growth. Soil should be well-drained with pH 6.5-8.0; cotton is sensitive to waterlogging, especially in the first 30 days. Seed treatment with imidacloprid protects against early sucking pests."
+  },
+  {
+    "id": "cotton-pests",
+    "crop": "Cotton",
+    "topic": "Pest Management",
+    "content": "Pink bollworm has become a major concern even in Bt cotton due to resistance development; monitor with pheromone traps and destroy crop residue after harvest to break the pest cycle. Whitefly transmits cotton leaf curl virus, especially severe in north India; yellow sticky traps and neem oil sprays at 5ml/litre help manage early infestations. Mealybug infestation appears as white cottony masses on stems and leaves; spray profenofos 50% EC if infestation crosses economic threshold. Avoid continuous use of the same insecticide group to prevent resistance — rotate between chemical groups every 2-3 sprays."
+  },
+  {
+    "id": "sugarcane-planting",
+    "crop": "Sugarcane",
+    "topic": "Planting & Spacing",
+    "content": "Sugarcane (Saccharum officinarum) is planted via sett (stem cutting) method, with each sett having 2-3 buds. Planting seasons in India include spring (February-March), autumn (September-October), and adsali (July-August) depending on region. Row spacing of 90-120 cm is standard, with setts placed end-to-end in furrows 15-20 cm deep. Adequate moisture at planting is essential for bud sprouting — irrigate immediately after planting if rainfall is insufficient. Seed rate of 35,000-40,000 three-budded setts per hectare ensures adequate plant population. Treating setts with fungicide (carbendazim) before planting prevents sett rot."
+  },
+  {
+    "id": "sugarcane-fertilizer",
+    "crop": "Sugarcane",
+    "topic": "Fertilizer Management",
+    "content": "Sugarcane is a heavy feeder, requiring 250-300 kg Nitrogen, 80-100 kg Phosphorus, and 100-120 kg Potassium per hectare for optimal yield. Nitrogen should be split into 3-4 doses: at planting, tillering (45 days), grand growth (90 days), and earthing-up (120 days) to match crop uptake and reduce leaching losses. Full phosphorus dose is applied at planting since it's immobile in soil. Potassium is split between planting and grand growth stage. Micronutrient deficiency, especially iron and zinc, is common in alkaline soils — foliar spray of ferrous sulphate (0.5%) corrects iron chlorosis effectively."
+  },
+  {
+    "id": "soybean-sowing",
+    "crop": "Soybean",
+    "topic": "Sowing & Management",
+    "content": "Soybean (Glycine max) is primarily a kharif crop sown with monsoon onset in June-July in central India (Madhya Pradesh, Maharashtra being major producers). Seed rate of 65-80 kg/ha is used with row spacing of 30-45 cm. Being a legume, soybean fixes atmospheric nitrogen through root nodules; seed treatment with Rhizobium culture before sowing significantly improves nodulation and reduces the need for nitrogen fertilizer. Soybean is sensitive to waterlogging — fields must have good drainage as even 24-48 hours of standing water can cause significant root damage and yield loss."
+  },
+  {
+    "id": "soybean-pests",
+    "crop": "Soybean",
+    "topic": "Pest & Disease Management",
+    "content": "Girdle beetle and stem fly are major early-season pests of soybean, cutting stems and causing plant lodging; seed treatment with thiamethoxam protects seedlings for the first 3-4 weeks. Yellow mosaic virus, transmitted by whitefly, causes yellow patches on leaves and significant yield loss in susceptible varieties — use tolerant varieties like JS-335 and control whitefly populations early. Rust disease appears as reddish-brown pustules on the underside of leaves during humid conditions; hexaconazole spray at first appearance limits spread. Pod borer infestation during flowering and pod formation requires monitoring with light traps and timely insecticide application."
+  },
+  {
+    "id": "general-soil-health",
+    "crop": "General",
+    "topic": "Soil Health Management",
+    "content": "Soil testing every 2-3 years helps determine nutrient status and pH, guiding precise fertilizer application instead of blanket recommendations. Ideal soil pH for most crops is 6.0-7.5; acidic soils (pH below 5.5) benefit from lime application, while alkaline soils (pH above 8.5) need gypsum treatment. Organic matter content below 0.5% indicates poor soil health — incorporating crop residue, farmyard manure (10-15 tonnes/ha), or green manuring with crops like dhaincha improves soil structure and microbial activity over 2-3 seasons. Avoid stubble burning as it destroys beneficial soil microorganisms and organic carbon; residue can instead be incorporated using happy seeders or composted."
+  },
+  {
+    "id": "general-fertilizer",
+    "crop": "General",
+    "topic": "Fertilizer Application Principles",
+    "content": "The 4R principle of nutrient management — Right source, Right rate, Right time, Right place — improves fertilizer use efficiency and reduces cost and environmental impact. Nitrogen is highly mobile and should be split-applied rather than given as a single basal dose, since single heavy doses are prone to leaching and volatilization losses of 30-40%. Phosphorus and potassium, being less mobile, are typically applied as basal dose at sowing. Use of Soil Health Card recommendations, where available, ensures location-specific balanced fertilization rather than generic NPK ratios. Integrated Nutrient Management combining organic manure with chemical fertilizers improves long-term soil fertility better than chemical fertilizer alone."
+  },
+  {
+    "id": "general-irrigation-tech",
+    "crop": "General",
+    "topic": "Water-Saving Irrigation Technology",
+    "content": "Drip irrigation delivers water directly to the root zone, reducing water use by 30-50% compared to flood irrigation while also reducing weed growth since inter-row areas stay dry. It is especially effective for row crops like cotton, sugarcane, and vegetables. Sprinkler irrigation suits closely spaced crops like wheat and groundnut, offering 20-30% water savings over flood irrigation with more uniform distribution. Government subsidies under the Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) cover 55-90% of micro-irrigation system costs depending on farmer category and state, making adoption more affordable for small and marginal farmers."
+  },
+  {
+    "id": "general-pest-ipm",
+    "crop": "General",
+    "topic": "Integrated Pest Management (IPM)",
+    "content": "Integrated Pest Management combines biological, cultural, and chemical methods to manage pests sustainably while minimizing chemical use. Crop rotation breaks pest life cycles — for example, rotating cotton with a non-host crop reduces pink bollworm carryover. Pheromone traps and light traps help monitor pest population before economic damage thresholds are crossed, allowing timely intervention. Biological control agents like Trichogramma wasps (egg parasitoids) and NPV (Nuclear Polyhedrosis Virus) sprays offer effective non-chemical control for bollworms and caterpillars. Chemical pesticides should be used only when pest population crosses the Economic Threshold Level (ETL), and spraying should be rotated between different chemical groups to delay resistance development."
+  },
+  {
+    "id": "general-weather-advisory",
+    "crop": "General",
+    "topic": "Weather-Based Crop Advisory",
+    "content": "Monitoring weather forecasts helps farmers time critical operations like sowing, fertilizer application, and harvesting to avoid losses from unexpected rain or heat. Avoid spraying pesticides or fertilizers if rain is expected within 24 hours, as it reduces efficacy and wastes input cost. Heatwave conditions during grain filling in wheat (above 32°C) can reduce yield by 4-5% per degree rise above optimal temperature — early sowing and heat-tolerant varieties help mitigate this risk. India Meteorological Department (IMD) and state agromet advisory services provide block-level forecasts; many states also offer SMS-based advisory services for registered farmers."
+  },
+  {
+    "id": "general-govt-schemes",
+    "crop": "General",
+    "topic": "Government Schemes for Farmers",
+    "content": "PM-KISAN provides direct income support of Rs. 6,000 per year to eligible farmer families in three equal installments. Pradhan Mantri Fasal Bima Yojana (PMFBY) offers crop insurance against yield loss from natural calamities, pests, and diseases, with farmer premium capped at 2% for kharif crops, 1.5% for rabi crops, and 5% for commercial/horticultural crops. Kisan Credit Card (KCC) scheme provides short-term credit for crop production needs at subsidized interest rates, with interest subvention of 2% making effective rates around 4% for prompt repayment. Soil Health Card scheme provides free soil testing every 2 years to help farmers apply balanced fertilizers based on actual soil nutrient status rather than guesswork."
+  },
+  {
+    "id": "maize-cultivation",
+    "crop": "Maize",
+    "topic": "Cultivation Practices",
+    "content": "Maize (Zea mays) is grown in both kharif (June-July sowing) and rabi (October-November sowing) seasons in India, with spring season also viable in some regions. Seed rate is 20-25 kg/ha for normal hybrids, with spacing of 60x20 cm for kharif and 60x25 cm for rabi season. Maize requires well-drained soil and is sensitive to waterlogging, especially during early growth stages. Critical irrigation stages are knee-high stage, tasseling, and grain filling — moisture stress during tasseling and silking can reduce yield by up to 50%. Fall armyworm has emerged as a significant new pest since 2018, requiring early detection and integrated management including pheromone traps and timely insecticide application."
+  },
+  {
+    "id": "vegetable-tomato",
+    "crop": "Tomato",
+    "topic": "Cultivation & Disease Management",
+    "content": "Tomato is grown year-round in India depending on region, with nursery raising taking 25-30 days before transplanting. Spacing of 60x45 cm is standard for indeterminate varieties, with staking recommended to support plant weight and improve fruit quality. Early blight and late blight are major fungal diseases causing leaf spots and fruit rot in humid conditions; copper-based fungicides and mancozeb sprays at 10-day intervals during disease-prone periods help control spread. Tomato leaf curl virus, transmitted by whitefly, causes severe stunting and yield loss; using virus-resistant varieties and managing whitefly population through yellow sticky traps and reflective mulch reduces incidence significantly. Calcium deficiency causes blossom end rot — foliar calcium nitrate spray corrects this during fruit development."
+  }
+]

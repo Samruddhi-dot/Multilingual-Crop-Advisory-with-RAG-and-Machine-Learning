@@ -1,0 +1,181 @@
+question,language,entry_id
+"When is the best time to sow wheat?",en,wheat-sowing
+"How much seed do I need to sow wheat in one acre?",en,wheat-sowing
+"What spacing should I follow while sowing wheat?",en,wheat-sowing
+"गेहूं की बुवाई का सही समय क्या है?",hi,wheat-sowing
+"एक एकड़ में गेहूं का कितना बीज लगता है?",hi,wheat-sowing
+"गेहूं बोते समय पंक्तियों के बीच कितनी दूरी रखनी चाहिए?",hi,wheat-sowing
+"गहू पेरणी कधी करावी?",mr,wheat-sowing
+"एकरी गव्हाचे किती बियाणे लागते?",mr,wheat-sowing
+"गहू पेरताना ओळींमधील अंतर किती ठेवावे?",mr,wheat-sowing
+"When should I irrigate wheat?",en,wheat-irrigation
+"How many times does wheat need watering?",en,wheat-irrigation
+"Which stages of wheat are most critical for irrigation?",en,wheat-irrigation
+"गेहूं में सिंचाई कब करनी चाहिए?",hi,wheat-irrigation
+"गेहूं को कितनी बार पानी देना पड़ता है?",hi,wheat-irrigation
+"गेहूं की किस अवस्था में सिंचाई सबसे जरूरी है?",hi,wheat-irrigation
+"गव्हाला पाणी कधी द्यावे?",mr,wheat-irrigation
+"गव्हाला किती वेळा पाणी द्यावे लागते?",mr,wheat-irrigation
+"गव्हाच्या कोणत्या अवस्थेत पाणी देणे सर्वात महत्त्वाचे आहे?",mr,wheat-irrigation
+"How do I protect wheat from pests and diseases?",en,wheat-pests
+"What diseases commonly attack wheat?",en,wheat-pests
+"My wheat leaves have yellow spots, what should I do?",en,wheat-pests
+"गेहूं को कीटों और रोगों से कैसे बचाएं?",hi,wheat-pests
+"गेहूं में कौन से रोग आमतौर पर लगते हैं?",hi,wheat-pests
+"गेहूं की पत्तियों पर पीले धब्बे दिख रहे हैं, क्या करें?",hi,wheat-pests
+"गव्हावरील कीड कशी नियंत्रित करावी?",mr,wheat-pests
+"गव्हावर कोणते रोग येतात?",mr,wheat-pests
+"गव्हाच्या पानांवर पिवळे डाग दिसत आहेत, काय करावे?",mr,wheat-pests
+"When should I transplant rice seedlings?",en,rice-sowing
+"How do I prepare a nursery for rice?",en,rice-sowing
+"How much seed is needed for one acre of paddy?",en,rice-sowing
+"धान की रोपाई कब करनी चाहिए?",hi,rice-sowing
+"धान की नर्सरी कैसे तैयार करें?",hi,rice-sowing
+"एक एकड़ धान के लिए कितना बीज चाहिए?",hi,rice-sowing
+"भात लावणी कधी करावी?",mr,rice-sowing
+"भाताची रोपवाटिका कशी तयार करावी?",mr,rice-sowing
+"एकरी भात बियाणे किती लागते?",mr,rice-sowing
+"How much water does a paddy field need?",en,rice-water
+"Should I keep standing water in the rice field all the time?",en,rice-water
+"When should I drain water from my rice field?",en,rice-water
+"धान के खेत में कितना पानी रखना चाहिए?",hi,rice-water
+"क्या धान के खेत में हमेशा पानी भरा रखना जरूरी है?",hi,rice-water
+"धान के खेत से पानी कब निकालना चाहिए?",hi,rice-water
+"भाताच्या शेतात किती पाणी ठेवावे?",mr,rice-water
+"भात शेतात नेहमी पाणी साचवून ठेवणे गरजेचे आहे का?",mr,rice-water
+"भात शेतातील पाणी कधी काढून टाकावे?",mr,rice-water
+"How can I control stem borer in rice?",en,rice-pests
+"What are the common diseases of paddy?",en,rice-pests
+"My rice leaves are folding and drying, what should I do?",en,rice-pests
+"धान में तना छेदक को कैसे रोकें?",hi,rice-pests
+"धान के प्रमुख रोग कौन से हैं?",hi,rice-pests
+"धान की पत्तियां मुड़कर सूख रही हैं, क्या करें?",hi,rice-pests
+"भातावरील खोडकिडा कसा नियंत्रित करावा?",mr,rice-pests
+"भातावर कोणते प्रमुख रोग पडतात?",mr,rice-pests
+"भाताची पाने गुंडाळून वाळत आहेत, काय करावे?",mr,rice-pests
+"What is the right time to sow cotton?",en,cotton-sowing
+"What spacing should I keep between cotton plants?",en,cotton-sowing
+"How do I prepare the field before sowing cotton?",en,cotton-sowing
+"कपास की बुवाई का सही समय क्या है?",hi,cotton-sowing
+"कपास के पौधों के बीच कितनी दूरी रखनी चाहिए?",hi,cotton-sowing
+"कपास बोने से पहले खेत कैसे तैयार करें?",hi,cotton-sowing
+"कापूस लागवड कधी करावी?",mr,cotton-sowing
+"कापसाच्या झाडांमधील अंतर किती ठेवावे?",mr,cotton-sowing
+"कापूस लावण्यापूर्वी शेताची तयारी कशी करावी?",mr,cotton-sowing
+"How do I control pink bollworm in cotton?",en,cotton-pests
+"My cotton plants have whiteflies, what should I do?",en,cotton-pests
+"How do I protect cotton from sucking pests?",en,cotton-pests
+"कपास में गुलाबी सुंडी को कैसे नियंत्रित करें?",hi,cotton-pests
+"कपास में सफेद मक्खी लग गई है, क्या करें?",hi,cotton-pests
+"कपास को रस चूसने वाले कीटों से कैसे बचाएं?",hi,cotton-pests
+"कापसातील गुलाबी बोंडअळी कशी नियंत्रित करावी?",mr,cotton-pests
+"कापसावर पांढरी माशी आली आहे, काय करावे?",mr,cotton-pests
+"कापसाचे रस शोषक किडींपासून संरक्षण कसे करावे?",mr,cotton-pests
+"When is the best time to plant sugarcane?",en,sugarcane-planting
+"How many sugarcane setts are needed per acre?",en,sugarcane-planting
+"What distance should I keep between sugarcane rows?",en,sugarcane-planting
+"गन्ना लगाने का सबसे अच्छा समय कब है?",hi,sugarcane-planting
+"एक एकड़ में गन्ने के कितने टुकड़े लगते हैं?",hi,sugarcane-planting
+"गन्ने की कतारों के बीच कितनी दूरी रखें?",hi,sugarcane-planting
+"ऊस लागवडीसाठी योग्य वेळ कोणती?",mr,sugarcane-planting
+"एकरी उसाचे किती बेणे लागते?",mr,sugarcane-planting
+"उसाच्या सरींमधील अंतर किती ठेवावे?",mr,sugarcane-planting
+"How should I manage fertilizer for sugarcane?",en,sugarcane-fertilizer
+"When should I apply nitrogen to sugarcane?",en,sugarcane-fertilizer
+"What nutrients does sugarcane need the most?",en,sugarcane-fertilizer
+"गन्ने में खाद का प्रबंधन कैसे करें?",hi,sugarcane-fertilizer
+"गन्ने में नाइट्रोजन कब डालनी चाहिए?",hi,sugarcane-fertilizer
+"गन्ने को सबसे ज्यादा कौन से पोषक तत्व चाहिए?",hi,sugarcane-fertilizer
+"उसाला खत व्यवस्थापन कसे करावे?",mr,sugarcane-fertilizer
+"उसाला नायट्रोजन कधी द्यावे?",mr,sugarcane-fertilizer
+"उसाला कोणती पोषक द्रव्ये सर्वाधिक लागतात?",mr,sugarcane-fertilizer
+"When should I sow soybean?",en,soybean-sowing
+"What is the seed rate for soybean per acre?",en,soybean-sowing
+"Should I treat soybean seeds before sowing?",en,soybean-sowing
+"सोयाबीन की बुवाई कब करनी चाहिए?",hi,soybean-sowing
+"एक एकड़ सोयाबीन के लिए कितना बीज लगता है?",hi,soybean-sowing
+"क्या सोयाबीन के बीज का उपचार जरूरी है?",hi,soybean-sowing
+"सोयाबीन पेरणी कधी करावी?",mr,soybean-sowing
+"एकरी सोयाबीन बियाणे किती लागते?",mr,soybean-sowing
+"सोयाबीन पेरणीपूर्वी बीजप्रक्रिया करावी का?",mr,soybean-sowing
+"How do I control pests in soybean?",en,soybean-pests
+"What diseases affect soybean crops?",en,soybean-pests
+"My soybean leaves are being eaten by caterpillars, what can I do?",en,soybean-pests
+"सोयाबीन में कीटों को कैसे नियंत्रित करें?",hi,soybean-pests
+"सोयाबीन की फसल में कौन से रोग लगते हैं?",hi,soybean-pests
+"सोयाबीन की पत्तियों को इल्लियां खा रही हैं, क्या करें?",hi,soybean-pests
+"सोयाबीनमधील किडींचे नियंत्रण कसे करावे?",mr,soybean-pests
+"सोयाबीन पिकावर कोणते रोग येतात?",mr,soybean-pests
+"सोयाबीनची पाने अळ्या खात आहेत, काय करावे?",mr,soybean-pests
+"How can I improve the health of my soil?",en,general-soil-health
+"Why should I get my soil tested?",en,general-soil-health
+"How does organic matter help the soil?",en,general-soil-health
+"अपनी मिट्टी की सेहत कैसे सुधारें?",hi,general-soil-health
+"मिट्टी की जांच क्यों करानी चाहिए?",hi,general-soil-health
+"जैविक पदार्थ मिट्टी की कैसे मदद करते हैं?",hi,general-soil-health
+"माझ्या जमिनीचे आरोग्य कसे सुधारावे?",mr,general-soil-health
+"माती परीक्षण का करावे?",mr,general-soil-health
+"सेंद्रिय पदार्थ जमिनीला कसे उपयोगी ठरतात?",mr,general-soil-health
+"How do I decide how much fertilizer to apply?",en,general-fertilizer
+"What is the difference between organic and chemical fertilizers?",en,general-fertilizer
+"When is the right time to apply fertilizer to crops?",en,general-fertilizer
+"खाद कितनी डालनी है यह कैसे तय करें?",hi,general-fertilizer
+"जैविक और रासायनिक खाद में क्या अंतर है?",hi,general-fertilizer
+"फसलों में खाद डालने का सही समय क्या है?",hi,general-fertilizer
+"खत किती द्यायचे हे कसे ठरवावे?",mr,general-fertilizer
+"सेंद्रिय आणि रासायनिक खतांमध्ये काय फरक आहे?",mr,general-fertilizer
+"पिकांना खत देण्याची योग्य वेळ कोणती?",mr,general-fertilizer
+"What is drip irrigation and how does it help?",en,general-irrigation-tech
+"How can I save water in farming?",en,general-irrigation-tech
+"Is sprinkler irrigation better than flood irrigation?",en,general-irrigation-tech
+"ड्रिप सिंचाई क्या है और इससे क्या फायदा होता है?",hi,general-irrigation-tech
+"खेती में पानी की बचत कैसे करें?",hi,general-irrigation-tech
+"क्या फव्वारा सिंचाई बाढ़ सिंचाई से बेहतर है?",hi,general-irrigation-tech
+"ठिबक सिंचन म्हणजे काय आणि त्याचा काय फायदा?",mr,general-irrigation-tech
+"शेतीत पाण्याची बचत कशी करावी?",mr,general-irrigation-tech
+"तुषार सिंचन पाटपाण्यापेक्षा चांगले आहे का?",mr,general-irrigation-tech
+"What is integrated pest management?",en,general-pest-ipm
+"How can I reduce pesticide use on my farm?",en,general-pest-ipm
+"What are natural ways to control pests?",en,general-pest-ipm
+"समेकित कीट प्रबंधन क्या है?",hi,general-pest-ipm
+"खेत में कीटनाशकों का उपयोग कैसे कम करें?",hi,general-pest-ipm
+"कीटों को नियंत्रित करने के प्राकृतिक तरीके क्या हैं?",hi,general-pest-ipm
+"एकात्मिक कीड व्यवस्थापन म्हणजे काय?",mr,general-pest-ipm
+"शेतात कीटकनाशकांचा वापर कसा कमी करावा?",mr,general-pest-ipm
+"किडींचे नियंत्रण करण्याचे नैसर्गिक मार्ग कोणते?",mr,general-pest-ipm
+"How should I protect my crops from heavy rain?",en,general-weather-advisory
+"What should I do to protect crops during a heat wave?",en,general-weather-advisory
+"How can weather forecasts help me plan farm work?",en,general-weather-advisory
+"भारी बारिश से फसलों को कैसे बचाएं?",hi,general-weather-advisory
+"लू के दौरान फसलों की सुरक्षा के लिए क्या करें?",hi,general-weather-advisory
+"मौसम पूर्वानुमान से खेती के काम की योजना कैसे बनाएं?",hi,general-weather-advisory
+"मुसळधार पावसापासून पिकांचे संरक्षण कसे करावे?",mr,general-weather-advisory
+"उष्णतेच्या लाटेत पिकांचे संरक्षण कसे करावे?",mr,general-weather-advisory
+"हवामान अंदाजाचा शेती नियोजनासाठी कसा उपयोग होतो?",mr,general-weather-advisory
+"What government schemes are available for farmers?",en,general-govt-schemes
+"How can I apply for crop insurance?",en,general-govt-schemes
+"Is there any subsidy for drip irrigation?",en,general-govt-schemes
+"किसानों के लिए कौन सी सरकारी योजनाएं उपलब्ध हैं?",hi,general-govt-schemes
+"फसल बीमा के लिए आवेदन कैसे करें?",hi,general-govt-schemes
+"क्या ड्रिप सिंचाई पर कोई सब्सिडी मिलती है?",hi,general-govt-schemes
+"शेतकऱ्यांसाठी कोणत्या सरकारी योजना उपलब्ध आहेत?",mr,general-govt-schemes
+"पीक विम्यासाठी अर्ज कसा करावा?",mr,general-govt-schemes
+"ठिबक सिंचनासाठी काही अनुदान मिळते का?",mr,general-govt-schemes
+"When should I sow maize?",en,maize-cultivation
+"How much fertilizer does maize need?",en,maize-cultivation
+"How do I control fall armyworm in maize?",en,maize-cultivation
+"मक्का की बुवाई कब करनी चाहिए?",hi,maize-cultivation
+"मक्का को कितनी खाद की जरूरत होती है?",hi,maize-cultivation
+"मक्का में फॉल आर्मीवर्म को कैसे नियंत्रित करें?",hi,maize-cultivation
+"मका पेरणी कधी करावी?",mr,maize-cultivation
+"मक्याला किती खत लागते?",mr,maize-cultivation
+"मक्यावरील लष्करी अळी कशी नियंत्रित करावी?",mr,maize-cultivation
+"How do I grow tomatoes successfully?",en,vegetable-tomato
+"How often should I water tomato plants?",en,vegetable-tomato
+"My tomato leaves are curling, what should I do?",en,vegetable-tomato
+"टमाटर की खेती कैसे करें?",hi,vegetable-tomato
+"टमाटर के पौधों में कितनी बार पानी देना चाहिए?",hi,vegetable-tomato
+"टमाटर की पत्तियां मुड़ रही हैं, क्या करें?",hi,vegetable-tomato
+"टोमॅटोची लागवड यशस्वीपणे कशी करावी?",mr,vegetable-tomato
+"टोमॅटोच्या झाडांना किती वेळा पाणी द्यावे?",mr,vegetable-tomato
+"टोमॅटोची पाने कुरळी होत आहेत, काय करावे?",mr,vegetable-tomato

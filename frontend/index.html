@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Krishi Mitra — Crop Advisory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="field-horizon" id="horizon">
+    <svg class="horizon-svg" viewBox="0 0 1440 180" preserveAspectRatio="none">
+      <path class="furrow" d="M0,140 Q360,110 720,140 T1440,140 L1440,180 L0,180 Z"></path>
+      <path class="furrow furrow--back" d="M0,160 Q480,130 960,160 T1440,155 L1440,180 L0,180 Z"></path>
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26">
+          <path d="M12 2C12 2 6 6 6 12.5C6 16.6 8.7 20 12 20C15.3 20 18 16.6 18 12.5C18 6 12 2 12 2Z" fill="currentColor" opacity="0.9"/>
+          <path d="M12 6.5V18" stroke="#F7F3E8" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <h1>Krishi Mitra</h1>
+        <p class="tagline" id="tagline">Your crop advisory companion</p>
+      </div>
+    </div>
+
+    <div class="lang-switcher" role="group" aria-label="Choose response language">
+      <button class="lang-btn active" data-lang="en">English</button>
+      <button class="lang-btn" data-lang="hi">हिंदी</button>
+      <button class="lang-btn" data-lang="mr">मराठी</button>
+    </div>
+  </header>
+
+  <main class="app">
+
+    <aside class="sidebar" id="sidebar">
+      <p class="sidebar-label" id="sidebarLabel">Ask about a crop</p>
+      <div class="crop-chips" id="cropChips">
+        <button class="chip" data-q="When should I sow wheat and how much seed do I need?">🌾 Wheat</button>
+        <button class="chip" data-q="What is the water management technique for rice that saves water?">🌱 Rice</button>
+        <button class="chip" data-q="How do I control pink bollworm in cotton?">☁️ Cotton</button>
+        <button class="chip" data-q="What is the fertilizer schedule for sugarcane?">🎋 Sugarcane</button>
+        <button class="chip" data-q="How do I treat soybean seeds before sowing?">🫘 Soybean</button>
+        <button class="chip" data-q="What government schemes are available for crop insurance?">🏛️ Govt Schemes</button>
+      </div>
+
+      <div class="status-panel" id="statusPanel">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Connecting...</span>
+      </div>
+    </aside>
+
+    <section class="chat-panel">
+      <div class="messages" id="messages">
+        <div class="welcome" id="welcome">
+          <h2>नमस्कार 🌿 Welcome</h2>
+          <p>Ask anything about sowing, irrigation, pests, fertilizer, or government schemes — for wheat, rice, cotton, sugarcane, soybean, maize, and more. Answers are grounded in real agronomy data and given in the language you choose above.</p>
+        </div>
+      </div>
+
+      <form class="composer" id="composer">
+        <textarea
+          id="questionInput"
+          placeholder="Ask a question — e.g. 'गव्हाला किती पाणी द्यावे?'"
+          rows="1"
+          aria-label="Your question"
+        ></textarea>
+        <button type="submit" class="send-btn" id="sendBtn" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 11L21 3L13 21L11 13L3 11Z" fill="currentColor"/></svg>
+        </button>
+      </form>
+      <p class="composer-hint">Krishi Mitra answers using verified agronomy sources — not general knowledge guesses.</p>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
